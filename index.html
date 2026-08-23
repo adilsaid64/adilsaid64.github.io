@@ -4,18 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Adil Said - Portfolio</title>
+    <script src="js/theme.js"></script>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-light py-3">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light py-3 sticky-top">
         <div class="container">
             <a class="navbar-brand" href="#">Adil Said - Portfolio</a>
+            <button type="button" class="theme-toggle ml-auto mr-2 ml-lg-3 order-lg-3" id="theme-toggle" aria-label="Switch to dark mode">
+                <i class="fas fa-moon" id="theme-toggle-icon"></i>
+            </button>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
                 <ul class="navbar-nav ml-auto">
                     <li class="nav-item">
                         <a class="nav-link" href="#work-experience">Work Experience</a>
@@ -47,8 +52,8 @@
     </nav>
 
     <div class="container-fluid py-4">
-        <div class="row">
-            <aside class="col-md-3 mt-4">
+        <div class="row layout-row">
+            <aside class="col-md-3 mt-4 sidebar">
                 <div class="text-center">
                     <div class="row justify-content-center">
                         <div class="col-6">
