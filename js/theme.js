@@ -15,15 +15,11 @@ function applySavedOrSystemTheme() {
 
 function updateToggleButton(theme) {
     var toggle = document.getElementById("theme-toggle");
-    var icon = document.getElementById("theme-toggle-icon");
-
-    if (!toggle || !icon) {
+    if (!toggle) {
         return;
     }
 
     var isDark = theme === "dark";
-    icon.classList.toggle("fa-sun", isDark);
-    icon.classList.toggle("fa-moon", !isDark);
     toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
 }
 

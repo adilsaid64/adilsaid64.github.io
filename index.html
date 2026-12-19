@@ -3,607 +3,227 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adil Said - Portfolio</title>
+    <title>Adil Said</title>
     <script src="js/theme.js"></script>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M6.5 9H3.7v11.3h2.8V9zM5.1 3.7A1.64 1.64 0 1 0 5.1 7a1.64 1.64 0 0 0 0-3.3zM20.3 13.3c0-3.1-1.7-4.5-3.9-4.5-1.8 0-2.6 1-3.1 1.7V9H10.6c0 .8 0 11.3 0 11.3h2.8v-6.3c0-.3 0-.7.1-1 .3-.7.9-1.5 2-1.5 1.4 0 2 1.1 2 2.7v6.1h2.8v-6.3z"/>
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.6.7.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.8v2.6c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/>
+        </symbol>
+        <symbol id="icon-medium" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M4.4 7.2c0-.2-.1-.4-.3-.5L2.5 4.9V4.6h5.2l4 8.8 3.5-8.8H20v.3l-1.4 1.3c-.1.1-.2.2-.2.4v10.8c0 .2.1.3.2.4l1.4 1.3v.3h-6.8v-.3l1.4-1.4c.1-.1.1-.2.1-.4V8.3l-4 10.1h-.5L6.2 8.3v8.1c0 .4.1.8.4 1.1l1.8 2.2v.3H3.1v-.3l1.8-2.2c.3-.3.4-.7.4-1.1V7.2z"/>
+        </symbol>
+        <symbol id="icon-email" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11zm1.7.3 7.3 5.1 7.3-5.1H4.7zM19.5 16V8.6l-7 4.9a1 1 0 0 1-1.1 0l-7-4.9V16h15.1z"/>
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12 17.2A5.2 5.2 0 1 1 12 6.8a5.2 5.2 0 0 1 0 10.4zm0-12.7a1 1 0 0 1 1 1V6a1 1 0 1 1-2 0V5.5a1 1 0 0 1 1-1zm0 13a1 1 0 0 1 1 1V19a1 1 0 1 1-2 0v-.5a1 1 0 0 1 1-1zM4.5 11a1 1 0 0 1 0 2H4a1 1 0 1 1 0-2h.5zm15.5 0a1 1 0 1 1 0 2H19.5a1 1 0 1 1 0-2H20zM6.1 6.1a1 1 0 0 1 1.4 0l.4.4A1 1 0 0 1 6.5 7.9l-.4-.4a1 1 0 0 1 0-1.4zm10.6 10.6a1 1 0 0 1 1.4 0l.4.4a1 1 0 1 1-1.4 1.4l-.4-.4a1 1 0 0 1 0-1.4zM6.1 17.9a1 1 0 0 1 0-1.4l.4-.4A1 1 0 1 1 7.9 17.5l-.4.4a1 1 0 0 1-1.4 0zm10.6-10.6a1 1 0 0 1 0-1.4l.4-.4A1 1 0 1 1 18.5 7l-.4.4a1 1 0 0 1-1.4 0z"/>
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M14.3 3.2a1 1 0 0 1 .2 1.8 7.2 7.2 0 1 0 8.5 8.5 1 1 0 0 1 1.8.2A9.2 9.2 0 1 1 14.3 3.2z"/>
+        </symbol>
+    </svg>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-light py-3 sticky-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">Adil Said - Portfolio</a>
-            <button type="button" class="theme-toggle ml-auto mr-2 ml-lg-3 order-lg-3" id="theme-toggle" aria-label="Switch to dark mode">
-                <i class="fas fa-moon" id="theme-toggle-icon"></i>
-            </button>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#work-experience">Work Experience</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#writing">Writing</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#education">Education</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills and Tools</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#hobbies">Hobbies</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://drive.google.com/file/d/1Y-pRHNVTwy-8efuaSLau5bkKjwtnQqmt/view?usp=drive_link">CV</a>
-                    </li>
-                </ul>
-            </div>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="site-name" href="#">Adil Said</a>
+            <nav class="site-nav">
+                <a href="#work">Work</a>
+                <a href="#projects">Projects</a>
+                <a href="#writing">Writing</a>
+                <a href="#contact">Contact</a>
+                <a href="https://drive.google.com/file/d/1Y-pRHNVTwy-8efuaSLau5bkKjwtnQqmt/view?usp=drive_link">CV</a>
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+                    <svg class="icon icon-moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+                    <svg class="icon icon-sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+                </button>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <div class="container-fluid py-4">
-        <div class="row layout-row">
-            <aside class="col-md-3 mt-4 sidebar">
-                <div class="text-center">
-                    <div class="row justify-content-center">
-                        <div class="col-6">
-                            <img src="assets/profile/adil.png" alt="Profile Picture" class="img-fluid rounded-circle mb-3">
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <p>Hello, I'm Adil. I'm an MLOps Engineer who likes building and scaling data-intensive and machine learning systems. Outside tech, I like Football, Running and Gym. Feel free to connect with me!</p>
-                    </div>
-                    <div class="mb-3">
-                        <a href="https://www.linkedin.com/in/adil-s64" class="mr-3" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin fa-2x"></i></a>
-                        <a href="https://github.com/adilsaid64" class="mr-3" target="_blank" aria-label="GitHub"><i class="fab fa-github fa-2x"></i></a>
-                        <a href="https://medium.com/@adilsaid64" class="mr-3" target="_blank" aria-label="Medium"><i class="fab fa-medium fa-2x"></i></a>
-                        <a href="mailto:adilsaid64@gmail.com" class="mr-3" aria-label="Email"><i class="fas fa-envelope fa-2x"></i></a>
-                    </div>
-                    <a href="#contact" class="btn btn-outline-primary btn-sm">Get in touch</a>
+    <main class="page">
+        <section class="intro">
+            <img src="assets/profile/adil.png" alt="Adil Said">
+            <div>
+                <h1>Adil Said</h1>
+                <p class="role">MLOps and software engineer. Manchester.</p>
+                <p>I like building and scaling data-intensive and machine learning systems.</p>
+                <p class="icon-links">
+                    <a href="https://www.linkedin.com/in/adil-s64" aria-label="LinkedIn">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/adilsaid64" aria-label="GitHub">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                        GitHub
+                    </a>
+                    <a href="https://medium.com/@adilsaid64" aria-label="Medium">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-medium"></use></svg>
+                        Medium
+                    </a>
+                    <a href="mailto:adilsaid64@gmail.com" aria-label="Email">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-email"></use></svg>
+                        Email
+                    </a>
+                </p>
+            </div>
+        </section>
+
+        <section id="work">
+            <h2>Work</h2>
+
+            <article class="job">
+                <img class="org-logo" src="assets/logos/aerocloud.jpeg" alt="AeroCloud">
+                <div>
+                    <h3>MLOps Engineer, AeroCloud</h3>
+                    <p class="meta">Feb 2026 – present · Manchester</p>
+                    <p>MLOps for models that run on the edge and in the cloud, from on-device computer vision to cloud forecasting.</p>
                 </div>
-            </aside>
+            </article>
 
-            <div class="col-md-9">
-                <section id="work-experience">
-                    <h2 class="mt-4">Work Experience</h2>
+            <article class="job">
+                <img class="org-logo" src="assets/logos/zally.jpeg" alt="Zally">
+                <div>
+                    <h3>Machine Learning Engineer, Zally</h3>
+                    <p class="meta">Jan 2025 – Feb 2026 · Manchester</p>
+                    <p>Productionised the behavioural authentication models. MLOps and Kubernetes, taking them from research into a system that could run in production.</p>
+                </div>
+            </article>
 
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/aerocloud.jpeg" alt="AeroCloud logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">AeroCloud - MLOps Engineer</h5>
-                                <p class="card-subtitle mb-2 text-muted">February 2026 - Present | United Kingdom, Manchester</p>
-                                <ul class="card-text">
-                                    <li>Implementing best MLOps practices for training and deploying machine learning models across edge and cloud environments.</li>
-                                </ul>
-                                <div>
-                                    <span class="badge badge-success">MLOps</span>
-                                    <span class="badge badge-success">Machine Learning</span>
-                                    <span class="badge badge-success">Model Deployment</span>
-                                    <span class="badge badge-success">Edge Computing</span>
-                                    <span class="badge badge-success">Cloud</span>
-                                    <span class="badge badge-success">Python</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <article class="job">
+                <img class="org-logo" src="assets/logos/zally.jpeg" alt="Zally">
+                <div>
+                    <h3>Data Scientist, Zally</h3>
+                    <p class="meta">Jul 2023 – Jan 2025 · Manchester</p>
+                    <p>Researched and built continuous behavioural ML models from IoT sensor data, for continuous authentication.</p>
+                </div>
+            </article>
 
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/zally.jpeg" alt="Zally logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">Zally - Machine Learning Engineer</h5>
-                                <p class="card-subtitle mb-2 text-muted">January 2025 - February 2026 | United Kingdom, Manchester</p>
-                                <ul class="card-text">
-                                    <li>Built and owned a production MLOps platform on AWS (EKS, MLflow, ZenML, SageMaker, BentoML), taking models from experiment to production in minutes and tracking 5000+ experiments.</li>
-                                    <li>Stabilised Kubernetes and cut infrastructure costs by ~15% with workload-specific node groups, autoscaling, and scale-to-zero model endpoints.</li>
-                                </ul>
-                                <div>
-                                    <span class="badge badge-success">MLOps</span>
-                                    <span class="badge badge-success">Kubernetes</span>
-                                    <span class="badge badge-success">AWS EKS</span>
-                                    <span class="badge badge-success">MLflow</span>
-                                    <span class="badge badge-success">ZenML</span>
-                                    <span class="badge badge-success">SageMaker</span>
-                                    <span class="badge badge-success">BentoML</span>
-                                    <span class="badge badge-success">Pulumi</span>
-                                    <span class="badge badge-success">Istio</span>
-                                    <span class="badge badge-success">Knative</span>
-                                    <span class="badge badge-success">Prometheus</span>
-                                    <span class="badge badge-success">Grafana</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <article class="job">
+                <img class="org-logo" src="assets/logos/upwork.svg" alt="Upwork">
+                <div>
+                    <h3>Data Engineer, Upwork</h3>
+                    <p class="meta">Jun 2022 – Jun 2024 · Remote</p>
+                    <p>Freelance data scraping and consultancy projects.</p>
+                </div>
+            </article>
+        </section>
 
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/zally.jpeg" alt="Zally logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">Zally - Data Scientist</h5>
-                                <p class="card-subtitle mb-2 text-muted">July 2023 - January 2025 | United Kingdom, Manchester</p>
-                                <ul class="card-text">
-                                    <li>Built ML fraud detection systems using IoT behavioural data for continuous authentication.</li>
-                                    <li>Developed feature engineering and training pipelines in Python, processing 7M+ rows per user, with real-time streaming on AWS Kinesis.</li>
-                                </ul>
-                                <div>
-                                    <span class="badge badge-success">Python</span>
-                                    <span class="badge badge-success">Machine Learning</span>
-                                    <span class="badge badge-success">AWS Kinesis</span>
-                                    <span class="badge badge-success">AWS Lambda</span>
-                                    <span class="badge badge-success">Feature Engineering</span>
-                                    <span class="badge badge-success">A/B Testing</span>
-                                    <span class="badge badge-success">Streamlit</span>
-                                    <span class="badge badge-success">Azure Artifacts</span>
-                                    <span class="badge badge-success">IoT</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <section id="projects">
+            <h2>Projects</h2>
 
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/freelance.webp" alt="Freelance logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">Freelance - Data Scientist/Engineer</h5>
-                                <p class="card-subtitle mb-2 text-muted">June 2022 - June 2024 | Remote</p>
-                                <ul class="card-text">
-                                    <li>Keeping up to date with latest development in data science and machine learning.</li>
-                                    <li>Data Consultancy for a high-street pawn shop that wanted to implement a sentiment analysis chatbot on their site.</li>
-                                </ul>
-                                <div>
-                                    <span class="badge badge-success">Python</span>
-                                    <span class="badge badge-success">R</span>
-                                    <span class="badge badge-success">SQL</span>
-                                    <span class="badge badge-success">Databases</span>
-                                    <span class="badge badge-success">Data Scraping</span>
-                                    <span class="badge badge-success">AWS</span>
-                                    <span class="badge badge-success">Apache Kafka</span>
-                                    <span class="badge badge-success">Apache Spark</span>
-                                    <span class="badge badge-success">Apache Airflow</span>
-                                    <span class="badge badge-success">Docker</span>
-                                    <span class="badge badge-success">Dimensionality Reduction</span>
-                                    <span class="badge badge-success">Regression and Classification</span>
-                                    <span class="badge badge-success">Data Modelling</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <article class="item">
+                <h3>open-rag-stack</h3>
+                <p>A production-oriented RAG stack: FastAPI, BentoML, Qdrant, LakeFS versioning, MLflow evaluation, Prometheus and Grafana. Built to work out what a RAG system needs after the demo.</p>
+                <p class="icon-links">
+                    <a href="https://github.com/adilsaid64/open-rag-stack">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                        GitHub
+                    </a>
+                    <a href="https://pub.towardsai.net/rag-in-practice-exploring-versioning-observability-and-evaluation-in-production-systems-85dc28e1d9a8">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-medium"></use></svg>
+                        Write-up
+                    </a>
+                </p>
+            </article>
 
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/gamedev.webp" alt="Game development logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">Freelance - Game Developer</h5>
-                                <p class="card-subtitle mb-2 text-muted">June 2014 - April 2016 | United Kingdom, London</p>
-                                <ul class="card-text">
-                                    <li>Self-taught 2 programming languages, Javascript and C# for game development at age 14 using Unity3D.</li>
-                                    <li>Published 5 Android games to the Google Play Store. Achieved over 1000 downloads. Averaged ratings between 3-5 stars.</li>
-                                </ul>
-                                <div>
-                                    <span class="badge badge-success">Javascript</span>
-                                    <span class="badge badge-success">C#</span>
-                                    <span class="badge badge-success">Unity3D</span>
-                                    <span class="badge badge-success">Mobile Deployment</span>
-                                    <span class="badge badge-success">Game Development</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+            <article class="item">
+                <h3>Distributed inference and drift detection</h3>
+                <p>Stateless model servers behind NGINX, stateful metric servers running KS tests on a rolling window, and Grafana for drift. Load-tested with Locust. Looking at how to scale the stateful side.</p>
+                <p class="icon-links">
+                    <a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                        GitHub
+                    </a>
+                </p>
+            </article>
 
-                <section id="projects">
-                    <h2 class="mt-4">Projects</h2>
-                    <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/football.webp" class="card-img-top" alt="Premier League prediction project">
-                                <div class="card-body">
-                                    <h5 class="card-title">Predicting Premier League Football Match wins using Bayesian Modelling</h5>
-                                    <p class="card-text">Combining my passion for Data Science and Football. In this project I use Bayesian Modelling to predict Premier League football match wins.</p>
-                                    <a href="https://github.com/adilsaid64/bayesian-football-match-prediction" target="_blank">
-                                        <img src="https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue" alt="GitHub Badge">
-                                    </a>
-                                    <a href="https://medium.com/@adilsaid64/predicting-premier-league-match-wins-using-bayesian-modelling-32eec733472e" target="_blank">
-                                        <img src="https://img.shields.io/badge/Medium-Read%20Article-green" alt="Medium Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">R</span>
-                                        <span class="badge badge-success">Machine Learning</span>
-                                        <span class="badge badge-success">Bayesian Modelling</span>
-                                        <span class="badge badge-success">Feature Engineering</span>
-                                        <span class="badge badge-success">Time Series</span>
-                                        <span class="badge badge-success">Future Prediction</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+            <article class="item">
+                <h3>trueid</h3>
+                <p>Windows Hello-style facial authentication for Linux, written in Rust. Daemon, CLI, and PAM, with RGB or IR camera capture. Work in progress.</p>
+                <p class="icon-links">
+                    <a href="https://github.com/adilsaid64/trueid">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                        GitHub
+                    </a>
+                </p>
+            </article>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/london-crime.jpg" class="card-img-top" alt="London crime dissertation">
-                                <div class="card-body">
-                                    <h5 class="card-title">Bayesian Spatial Temporal Analysis of Violent Crime in London</h5>
-                                    <p class="card-text">Final year dissertation. A niche application of Bayesian Spatial Temporal Models to model spatial and temporal trends of violent crime in London.</p>
-                                    <a href="https://drive.google.com/file/d/11Vl5IxasV1kNHC6CSwgzp14h9KZVHdrw/view" target="_blank">
-                                        <img src="https://img.shields.io/badge/Google Drive-Read%20Dissertation-blue" alt="Dissertation Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">R</span>
-                                        <span class="badge badge-success">Spatial Temporal Models</span>
-                                        <span class="badge badge-success">Bayesian</span>
-                                        <span class="badge badge-success">Spatial Analysis</span>
-                                        <span class="badge badge-success">Temporal Analysis</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+            <article class="item">
+                <h3>Homelab on Proxmox and k3s</h3>
+                <p>Home cluster provisioned with Pulumi/SST. Grafana, Loki, Tempo, MinIO, MQTT, and the usual observability stack, all as infrastructure code.</p>
+                <p class="icon-links">
+                    <a href="https://github.com/adilsaid64/k3s-homelab-deployment">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+                        GitHub
+                    </a>
+                </p>
+            </article>
+        </section>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/reddit.gif" class="card-img-top" alt="Reddit sentiment dashboard">
-                                <div class="card-body">
-                                    <h5 class="card-title">Reddit Sentiment Analysis Streamlit Dashboard</h5>
-                                    <p class="card-text">A Reddit Sentiment Analysis Streamlit Application. Users can search for a subreddit and get a sentiment summary of all posts and comments in the subreddit. Users can also see trends in sentiment.</p>
-                                    <a href="https://github.com/adilsaid64/reddit-project" target="_blank">
-                                        <img src="https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue" alt="GitHub Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">NLP</span>
-                                        <span class="badge badge-success">Streamlit</span>
-                                        <span class="badge badge-success">Visualisations</span>
-                                        <span class="badge badge-success">Deployment</span>
-                                        <span class="badge badge-success">AWS S3</span>
-                                        <span class="badge badge-success">Data Modelling</span>
-                                        <span class="badge badge-success">Sentiment Analysis</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+        <section id="writing">
+            <h2>Writing</h2>
+            <p class="plain">Notes on data-intensive systems, machine learning, and MLOps.</p>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/london-crime.gif" class="card-img-top" alt="A decade of crime in London">
-                                <div class="card-body">
-                                    <h5 class="card-title">A Decade of Crime in London: An Exploratory Analysis of Crimes in London</h5>
-                                    <p class="card-text">An exploratory analysis of crime in London. Highlighting high crime rate areas and most prevalent crimes. Exploring how crime in London has evolved since 2011 to 2023.</p>
-                                    <a href="https://github.com/adilsaid64/london-crime" target="_blank">
-                                        <img src="https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue" alt="GitHub Badge">
-                                    </a>
-                                    <a href="https://medium.com/@adilsaid64/a-decade-of-crime-in-london-insights-from-spatial-temporal-data-9781369dccb6" target="_blank">
-                                        <img src="https://img.shields.io/badge/Medium-Read%20Article-green" alt="Medium Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">Exploratory Analysis</span>
-                                        <span class="badge badge-success">Spatial Temporal Data</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+            <article class="item">
+                <h3><a href="https://blog.dataengineerthings.org/apache-kafka-explained-be4b6f6d1591">Apache Kafka Explained</a></h3>
+                <p class="meta">Jan 2025 · Data Engineer Things</p>
+                <p>The theory behind Kafka for real-time streams.</p>
+            </article>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/book-rec.gif" class="card-img-top" alt="Book recommendation system">
-                                <div class="card-body">
-                                    <h5 class="card-title">Reading Recommendation System Deployed with Flask</h5>
-                                    <p class="card-text">An end to end book recommendation system. Built a search engine using cosine similarity that allows users to search for books, rate them and create user profiles. Book recommendations are then created using collaborative filtering.</p>
-                                    <a href="https://github.com/adilsaid64/book-rec-system" target="_blank">
-                                        <img src="https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue" alt="GitHub Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">Recommender Systems</span>
-                                        <span class="badge badge-success">Search Engines</span>
-                                        <span class="badge badge-success">Collaborative Filtering</span>
-                                        <span class="badge badge-success">Cosine Similarity</span>
-                                        <span class="badge badge-success">Flask</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+            <article class="item">
+                <h3><a href="https://pub.towardsai.net/rag-in-practice-exploring-versioning-observability-and-evaluation-in-production-systems-85dc28e1d9a8">RAG in Practice</a></h3>
+                <p class="meta">Jun 2025 · Towards AI</p>
+                <p>Versioning, observability, and evaluation in a production-minded RAG system.</p>
+            </article>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/games.gif" class="card-img-top" alt="Android games">
-                                <div class="card-body">
-                                    <h5 class="card-title">Android Games</h5>
-                                    <p class="card-text">Published 5 android games to the Google Playstore. 'Blizard' got 1000 downloads and 'Platform' had an average rating of 4/5 stars. Self taught game development at 14.</p>
-                                    <div>
-                                        <span class="badge badge-success">Javascript</span>
-                                        <span class="badge badge-success">C#</span>
-                                        <span class="badge badge-success">Unity3D</span>
-                                        <span class="badge badge-success">Deployment</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+            <article class="item">
+                <h3><a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">Refactoring a FastAPI inference endpoint</a></h3>
+                <p class="meta">Jan 2026 · Towards AI</p>
+                <p>Replacing a growing if-else endpoint with interfaces, adapters, factories, and dependency injection.</p>
+            </article>
 
-                <section id="writing">
-                    <h2 class="mt-4">Writing</h2>
-                    <p class="text-muted">I write about data-intensive systems, machine learning, and MLOps.</p>
-                    <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <div class="card h-100">
-                                <img src="assets/writing/kafka.jpg" class="card-img-top" alt="Apache Kafka Explained">
-                                <div class="card-body">
-                                    <p class="card-subtitle mb-2 text-muted">Jan 2025 · Data Engineer Things</p>
-                                    <h5 class="card-title">Apache Kafka Explained</h5>
-                                    <p class="card-text">Understanding the theory behind Apache Kafka for managing real-time streams.</p>
-                                    <a href="https://blog.dataengineerthings.org/apache-kafka-explained-be4b6f6d1591" target="_blank">Read article</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <div class="card h-100">
-                                <img src="assets/writing/rag.png" class="card-img-top" alt="RAG in Practice">
-                                <div class="card-body">
-                                    <p class="card-subtitle mb-2 text-muted">Jun 2025 · Towards AI</p>
-                                    <h5 class="card-title">RAG in Practice: Versioning, Observability, and Evaluation</h5>
-                                    <p class="card-text">A production-focused RAG system exploring MLOps and LLMOps best practices with open-source tools.</p>
-                                    <a href="https://pub.towardsai.net/rag-in-practice-exploring-versioning-observability-and-evaluation-in-production-systems-85dc28e1d9a8" target="_blank">Read article</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <div class="card h-100">
-                                <img src="assets/writing/scd.jpg" class="card-img-top" alt="Slowly Changing Dimensions">
-                                <div class="card-body">
-                                    <p class="card-subtitle mb-2 text-muted">Jul 2024</p>
-                                    <h5 class="card-title">Understanding Slowly Changing Dimensions</h5>
-                                    <p class="card-text">Types 0 to 3, and how to choose the right SCD strategy in data engineering.</p>
-                                    <a href="https://medium.com/@adilsaid64/understanding-slowly-changing-dimensions-types-0-to-3-and-how-to-choose-the-right-strategy-acd7c4a61ed3" target="_blank">Read article</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <p>
-                        <a href="https://medium.com/@adilsaid64" target="_blank">See all articles on Medium →</a>
-                    </p>
-                </section>
+            <p class="icon-links">
+                <a href="https://medium.com/@adilsaid64">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-medium"></use></svg>
+                    More articles
+                </a>
+            </p>
+        </section>
 
-                <section id="education">
-                    <h2 class="mt-4">Education</h2>
-                    <div class="card mb-3">
-                        <div class="card-body d-flex align-items-center">
-                            <img src="assets/logos/university.jpeg" alt="University of Greenwich logo" class="mr-3" style="width: 75px;">
-                            <div>
-                                <h5 class="card-title">University of Greenwich</h5>
-                                <p class="card-subtitle mb-2 text-muted">September 2019 - June 2023 | United Kingdom, London</p>
-                                <p class="card-text"><strong>Subject:</strong> B.Sc. (Hons) in Mathematics</p>
-                                <p class="card-text"><strong>Grade:</strong> First Class ~ 4.0 GPA</p>
-                                <p class="card-text"><strong>Modules:</strong> Linear Algebra, Vector Calculus, Partial Differential Equations, Optimization, Bayesian Inference, Linear Models, Financial Time Series etc.</p>
-                                <p class="card-text"><strong>Final Year Dissertation:</strong> Modelling the risk of violent crime in London using Bayesian Spatial Temporal Models.
-                                  My dissertation involved a niche application of Bayesian Spatial Temporal Models to analyze violent crime in London, focusing on identifying spatial and temporal crime patterns.</p>
-                                <div>
-                                    <span class="badge badge-success">Machine Learning</span>
-                                    <span class="badge badge-success">Statistical Analysis</span>
-                                    <span class="badge badge-success">Python & R Programming</span>
-                                    <span class="badge badge-success">Statistical Inference</span>
-                                    <span class="badge badge-success">Probability</span>
-                                    <span class="badge badge-success">Bayesian Inference</span>
-                                    <span class="badge badge-success">Hypothesis Testing</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        <section id="education">
+            <h2>Education</h2>
+            <article class="job">
+                <img class="org-logo" src="assets/logos/university.jpeg" alt="University of Greenwich">
+                <div>
+                    <h3>BSc Mathematics, University of Greenwich</h3>
+                    <p class="meta">2020–2023 · First Class</p>
+                    <p>Dissertation on modelling violent crime in London with Bayesian spatial-temporal models.</p>
+                </div>
+            </article>
+        </section>
 
-                    <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/wave-solver.gif" class="card-img-top" alt="Wave equation solver">
-                                <div class="card-body">
-                                    <h5 class="card-title">Wave Equation Solver</h5>
-                                    <p class="card-subtitle mb-2 text-muted">MATH1151</p>
-                                    <p class="card-text">Coursework for MATH1151 Partial Differential Equations. Coursework involved solving the wave equation using Python.</p>
-                                    <div>
-                                        <span class="badge badge-success">Python</span>
-                                        <span class="badge badge-success">Numerical Analysis</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p class="plain">Email is easiest.</p>
+            <p class="icon-links">
+                <a href="mailto:adilsaid64@gmail.com">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-email"></use></svg>
+                    adilsaid64@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/adil-s64">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                    LinkedIn
+                </a>
+            </p>
+        </section>
 
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/bayesian-linear.gif" class="card-img-top" alt="Bayesian linear models">
-                                <div class="card-body">
-                                    <h5 class="card-title">Bayesian Linear Models and Analysis</h5>
-                                    <p class="card-subtitle mb-2 text-muted">MATH1189</p>
-                                    <p class="card-text">Involved Bayesian statistical analysis using JAGS for regression, Gibbs sampling, and logistic regression for the Challenger study which emphasized predicting O-ring failure at varying temperatures.</p>
-                                    <div>
-                                        <span class="badge badge-success">R</span>
-                                        <span class="badge badge-success">R-Jags</span>
-                                        <span class="badge badge-success">Metropolis and Gibbs Sampling</span>
-                                        <span class="badge badge-success">MCMC</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col-md-4 mb-4">
-                            <div class="card">
-                                <img src="assets/projects/financial-timeseries.gif" class="card-img-top" alt="Financial time series">
-                                <div class="card-body">
-                                    <h5 class="card-title">Financial Time Series</h5>
-                                    <p class="card-subtitle mb-2 text-muted">MATH1122</p>
-                                    <p class="card-text">Coursework for MATH1122 Financial Time Series. Involved exploratory analysis of SP500 data. Analysed log returns and performed Jarque and Bera test for normality. Tested for ARCH effects using the Lagrange Multiplier Statistic and fit ARCH(1) and GARCH(1,1) models.</p>
-                                    <a href="https://github.com/adilsaid64/Data-Science-and-Machine-Learning-Portfolio/blob/main/Time%20Series%20SP500%20Analysis%20CW%201%20in%20R.ipynb" target="_blank">
-                                        <img src="https://img.shields.io/badge/GitHub-View%20on%20GitHub-blue" alt="GitHub Badge">
-                                    </a>
-                                    <div>
-                                        <span class="badge badge-success">R</span>
-                                        <span class="badge badge-success">Financial Time Series</span>
-                                        <span class="badge badge-success">Hypothesis Testing</span>
-                                        <span class="badge badge-success">ARIMA</span>
-                                        <span class="badge badge-success">GARCH</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="skills">
-                    <h2 class="mt-4">Skills and Tools</h2>
-                    <div class="row">
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/python.png" alt="Python" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Python</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/r.png" alt="R" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">R</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/postgresql.png" alt="PostgreSQL" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">PostgreSQL</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/apache-airflow.png" alt="Apache Airflow" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Apache Airflow</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/aws.png" alt="AWS" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">AWS</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/azure.png" alt="Azure" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Azure</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/docker.png" alt="Docker" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Docker</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/pandas.png" alt="Pandas" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Pandas</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/scikit-learn.png" alt="Scikit Learn" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Scikit Learn</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/numpy.png" alt="NumPy" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">NumPy</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/flask.png" alt="Flask" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Flask</h5>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-2 mb-3">
-                            <div class="card h-100 text-center">
-                                <div class="card-body">
-                                    <img src="assets/skills/streamlit.png" alt="Streamlit" class="mb-3" style="width: 50px;">
-                                    <h5 class="card-title">Streamlit</h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="hobbies">
-                    <h2 class="mt-4">Hobbies</h2>
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <div class="row">
-                                <div class="col-4 p-2">
-                                    <img src="assets/hobbies/kickups.gif" alt="Doing kick-ups with a soccer ball" class="img-fluid">
-                                </div>
-                                <div class="col-4 p-2">
-                                    <img src="assets/hobbies/running.jpg" alt="Running in a park" class="img-fluid">
-                                </div>
-                                <div class="col-4 p-2">
-                                    <img src="assets/hobbies/climbing.gif" alt="Climbing a rock wall" class="img-fluid">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="contact">
-                    <h2 class="mt-4">Get in touch</h2>
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <p class="card-text">If you'd like to get in touch, feel free to message. Happy to chat about work, writing, or anything else.</p>
-                            <a href="mailto:adilsaid64@gmail.com" class="btn btn-primary mr-2 mb-2">
-                                <i class="fas fa-envelope mr-1"></i> Email me
-                            </a>
-                            <a href="https://www.linkedin.com/in/adil-s64" class="btn btn-outline-primary mb-2" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-linkedin mr-1"></i> LinkedIn
-                            </a>
-                        </div>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </div>
-
-    <div class="text-center bg-light text-muted py-3">
-        <p>&copy; 2026 Adil Said. All Rights Reserved.</p>
-    </div>
-
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <p class="footer">© 2026 Adil Said</p>
+    </main>
 </body>
 </html>
