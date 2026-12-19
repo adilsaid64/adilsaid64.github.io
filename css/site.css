@@ -211,7 +211,7 @@ h2 {
 .thumb {
     width: 112px;
     height: 72px;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     border: 1px solid var(--line);
     background: #fff;
