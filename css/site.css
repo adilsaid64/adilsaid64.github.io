@@ -202,6 +202,33 @@ h2 {
     font-weight: 600;
 }
 
+.writing-item {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+}
+
+.thumb {
+    width: 112px;
+    height: 72px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+
+@media (max-width: 560px) {
+    .writing-item {
+        flex-direction: column;
+    }
+
+    .thumb {
+        width: 100%;
+        height: auto;
+        max-height: 160px;
+    }
+}
+
 .meta {
     margin: 0.15rem 0 0.45rem;
     font-family: system-ui, sans-serif;
