@@ -211,21 +211,18 @@ h2 {
 .thumb {
     width: 112px;
     height: 72px;
+    max-width: 112px;
+    max-height: 72px;
     object-fit: contain;
     display: block;
+    flex-shrink: 0;
     border: 1px solid var(--line);
     background: #fff;
 }
 
 @media (max-width: 560px) {
     .writing-item {
-        flex-direction: column;
-    }
-
-    .thumb {
-        width: 100%;
-        height: auto;
-        max-height: 160px;
+        flex-direction: row;
     }
 }
 
