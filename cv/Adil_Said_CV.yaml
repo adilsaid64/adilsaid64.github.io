@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Adil Said
+  headline: Machine Learning Operations Engineer
+  phone: "+447746185191"
+  email: adilsaid64@gmail.com
+  custom_connections:
+    - placeholder: British Citizen
+      url: null
+      fontawesome_icon: passport
+    - placeholder: LinkedIn
+      url: https://www.linkedin.com/in/adil-s64
+      fontawesome_icon: linkedin
+    - placeholder: GitHub
+      url: https://github.com/adilsaid64
+      fontawesome_icon: github
+    - placeholder: Portfolio
+      url: https://adilsaid64.github.io/
+      fontawesome_icon: link
+    - placeholder: Medium
+      url: https://medium.com/@adilsaid64
+      fontawesome_icon: medium
+  sections:
+    summary:
+      - Machine Learning Operations Engineer with **3+ years** building and deploying ML systems in the cloud and on the edge, from model lifecycle and monitoring to production inference.
+    experience:
+      - company: AeroCloud Systems
+        position: Machine Learning Operations Engineer (MLOps)
+        start_date: 2026-02
+        end_date: present
+        location: Manchester, UK
+        highlights:
+          - Set up **MLOps as a service** with MLflow, ZenML and AWS SageMaker, and standardised model training, model registries and model promotions across about **20 models**.
+          - Helped build **Optic**, the production application that uses the MLOps service and handles over **1 million events a day**.
+          - Automated deployment of **8 computer vision models** to **20+ NVIDIA Jetson** devices in Europe and the US, using MQTT, MLflow and on-device TensorRT conversion.
+          - Built an **event-driven forecasting pipeline** on AWS, scoring predictions against ground truth as outcomes arrive.
+          - Replaced manual AWS Greengrass deployments with Pulumi and SST, cutting deployment time from about **30 minutes to 2 minutes**, and introduced ephemeral environments with automated integration testing.
+          - Automated OTA package updates and X.509 certificate rotation across edge devices on restricted networks.
+      - company: Zally
+        position: Machine Learning Engineer
+        start_date: 2025-01
+        end_date: 2026-02
+        location: Manchester, UK
+        highlights:
+          - Stabilised a production EKS platform that had been crashing weekly, using workload-specific node groups and autoscaling to support **5,000+ ML experiments**.
+          - Cut P95 inference latency from **30s to 3s** through infrastructure and resource-allocation work, validated with Locust load testing.
+          - Cut developer environment setup from **2 days to 20 minutes** with Pulumi and isolated ephemeral environments on shared EKS.
+          - Deployed Knative and Istio for scale-to-zero, canary releases and full-stack observability.
+      - company: Zally
+        position: Full Stack Data Scientist
+        start_date: 2023-07
+        end_date: 2025-01
+        location: Manchester, UK
+        highlights:
+          - Built 2 proof-of-concept fraud detection systems from touch and IoT behaviour, and improved model accuracy by **20%** across 100+ A/B tests.
+          - Delivered team objectives that helped secure a **£1.6M** investment.
+      - company: Freelancer/Upwork
+        position: Data Engineer
+        start_date: 2022-06
+        end_date: 2024-07
+        location: Remote
+        highlights:
+          - Delivered 5 projects for 4 clients, including scraping and cleaning 119 files into SQLite for census visualisation.
+    education:
+      - institution: University of Greenwich
+        area: Mathematics
+        degree: BSc (Hons)
+        date: May 2023
+        location: London, UK
+        summary: "**First Class Honours**"
+    projects:
+      - name: "AI Language Learning App | React, TypeScript, Firebase, GCP"
+        highlights:
+          - Building an app that generates personalised questions and real-time feedback with LLMs.
+      - name: "Bayesian Spatial Temporal Modelling of Violent Crimes in London | [Article](https://medium.com/@adilsaid64/a-decade-of-crime-in-london-insights-from-spatial-temporal-data-9781369dccb6)"
+        highlights:
+          - Highest dissertation mark in a cohort of 70, at **88%**, using spatiotemporal models across 32 London boroughs.
+      - name: "Bayesian Premier League Match Win Prediction | [Article](https://medium.com/@adilsaid64/predicting-premier-league-match-wins-using-bayesian-modelling-32eec733472e)"
+        highlights:
+          - Engineered rolling-average features and fitted Bayesian models for match prediction.
+    skills:
+      - Python, AWS, MLflow, ZenML, SageMaker, EKS, Pulumi, MQTT, TensorRT, Knative, Istio
+design:
+  theme: engineeringresumes
+  page:
+    size: a4
+    top_margin: 0.45in
+    bottom_margin: 0.4in
+    left_margin: 0.55in
+    right_margin: 0.55in
+    show_footer: false
+    show_top_note: false
+  colors:
+    body: rgb(0, 0, 0)
+    name: rgb(0, 0, 0)
+    headline: rgb(0, 0, 0)
+    connections: rgb(0, 0, 0)
+    section_titles: rgb(0, 0, 0)
+    links: rgb(0, 0, 0)
+  typography:
+    alignment: justified-with-no-hyphenation
+    line_spacing: 0.6em
+    font_size:
+      body: 10pt
+      name: 22pt
+      connections: 9pt
+  links:
+    underline: false
+    show_external_link_icon: false
+  header:
+    alignment: center
+    space_below_name: 0.3cm
+    space_below_headline: 0.2cm
+    space_below_connections: 0.3cm
+    connections:
+      phone_number_format: international
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: "|"
+      space_between_connections: 0.26cm
+  section_titles:
+    space_above: 0.5cm
+    space_below: 0.3cm
+  sections:
+    space_between_regular_entries: 0.42cm
+    space_between_text_based_entries: 0.15cm
+    show_time_spans_in: []
+  entries:
+    summary:
+      space_above: 0.08cm
+    highlights:
+      space_above: 0.08cm
+      space_between_items: 0.08cm
+  templates:
+    education_entry:
+      date_and_location_column: "**DATE**"
+    experience_entry:
+      date_and_location_column: "**DATE**"
+    normal_entry:
+      main_column: "**NAME**\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: ""
+locale:
+  language: english
+  present: Current
+settings:
+  current_date: today
+  pdf_title: Adil Said - CV
+  render_command:
+    output_folder: rendercv_output
+    pdf_path: ../cv.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true
