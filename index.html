@@ -39,6 +39,7 @@
                 <a href="#work">Work</a>
                 <a href="#projects">Projects</a>
                 <a href="#writing">Writing</a>
+                <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
                 <a href="cv.pdf">CV</a>
                 <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
@@ -306,8 +307,9 @@
                 <img class="org-logo" src="assets/logos/university.jpeg" alt="University of Greenwich">
                 <div>
                     <h3>BSc Mathematics, University of Greenwich</h3>
-                    <p class="meta">2020–2023 · First Class</p>
-                    <p>Dissertation on modelling violent crime in London with Bayesian spatial-temporal models.</p>
+                    <p class="meta">2020–2023 · First Class Honours</p>
+                    <p>Modules included Bayesian inference, linear models, financial time series, partial differential equations, optimisation, and linear algebra.</p>
+                    <p>Dissertation on modelling the risk of violent crime in London with Bayesian spatial-temporal models, looking at how that risk changed across boroughs and over time.</p>
                     <p class="icon-links">
                         <a href="https://drive.google.com/file/d/11Vl5IxasV1kNHC6CSwgzp14h9KZVHdrw/view">
                             <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-doc"></use></svg>
@@ -316,6 +318,49 @@
                     </p>
                 </div>
             </article>
+
+            <p class="related-label">Related coursework</p>
+
+            <div class="coursework-row">
+                <button type="button" class="coursework-arrow" id="coursework-prev" aria-label="Previous coursework">‹</button>
+                <div class="coursework" id="coursework">
+                    <article class="item writing-item coursework-card is-active">
+                        <img class="thumb" src="assets/projects/wave-solver.gif" alt="" width="112" height="72">
+                        <div>
+                            <h3>Wave equation solver</h3>
+                            <p class="meta">MATH1151 · Partial differential equations</p>
+                            <p>Solved the wave equation numerically in Python.</p>
+                        </div>
+                    </article>
+
+                    <article class="item writing-item coursework-card">
+                        <img class="thumb" src="assets/projects/bayesian-linear.gif" alt="" width="112" height="72">
+                        <div>
+                            <h3>Bayesian linear models</h3>
+                            <p class="meta">MATH1189</p>
+                            <p>Bayesian regression and logistic regression in R with JAGS, including the Challenger O-ring study.</p>
+                        </div>
+                    </article>
+
+                    <article class="item writing-item coursework-card">
+                        <a href="https://github.com/adilsaid64/Data-Science-and-Machine-Learning-Portfolio/blob/main/Time%20Series%20SP500%20Analysis%20CW%201%20in%20R.ipynb">
+                            <img class="thumb" src="assets/projects/financial-timeseries.gif" alt="" width="112" height="72">
+                        </a>
+                        <div>
+                            <h3>Financial time series</h3>
+                            <p class="meta">MATH1122</p>
+                            <p>S&amp;P 500 log returns, normality tests, and ARCH/GARCH models in R.</p>
+                            <p class="icon-links">
+                                <a href="https://github.com/adilsaid64/Data-Science-and-Machine-Learning-Portfolio/blob/main/Time%20Series%20SP500%20Analysis%20CW%201%20in%20R.ipynb">
+                                    <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-github"></use></svg>
+                                    Notebook
+                                </a>
+                            </p>
+                        </div>
+                    </article>
+                </div>
+                <button type="button" class="coursework-arrow" id="coursework-next" aria-label="Next coursework">›</button>
+            </div>
         </section>
 
         <section id="contact">
@@ -335,5 +380,6 @@
 
         <p class="footer">© 2026 Adil Said</p>
     </main>
+    <script src="js/coursework.js"></script>
 </body>
 </html>

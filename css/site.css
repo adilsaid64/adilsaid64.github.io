@@ -17,7 +17,7 @@
 }
 
 html {
-    scroll-padding-top: 3.5rem;
+    scroll-padding-top: 6.5rem;
 }
 
 body {
@@ -246,8 +246,53 @@ h2 {
     font-size: 0.9rem;
 }
 
-.related-label + .icon-links {
-    margin-top: 0.35rem;
+.related-label + .icon-links,
+.related-label + .writing-item,
+.related-label + .coursework-row {
+    margin-top: 0.7rem;
+}
+
+.coursework-row {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.coursework {
+    flex: 1;
+    min-width: 0;
+}
+
+.coursework-card {
+    display: none;
+    margin: 0;
+}
+
+.coursework-card.is-active {
+    display: flex;
+}
+
+.coursework-arrow {
+    flex-shrink: 0;
+    width: 1.6rem;
+    height: 1.6rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--link);
+    font-family: system-ui, sans-serif;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.coursework-arrow:hover {
+    color: var(--text);
+}
+
+.coursework-arrow:disabled {
+    color: var(--muted);
+    cursor: default;
 }
 
 .footer {
