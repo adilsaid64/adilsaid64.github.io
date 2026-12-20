@@ -238,6 +238,18 @@ h2 {
     margin: 0.4rem 0;
 }
 
+.coming-soon,
+.related-label {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+}
+
+.related-label + .icon-links {
+    margin-top: 0.35rem;
+}
+
 .footer {
     margin-top: 3rem;
     font-family: system-ui, sans-serif;
