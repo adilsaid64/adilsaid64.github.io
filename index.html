@@ -97,37 +97,83 @@
                     <h3>Machine Learning Engineer, Zally</h3>
                     <p class="meta">Jan 2025 – Feb 2026 · Manchester</p>
                     <p>Productionised the behavioural authentication models. MLOps and Kubernetes, taking them from research into a system that could run in production.</p>
-                    <p class="related-label">Related projects and write-ups</p>
-                    <p class="icon-links">
-                        <a href="https://www.linkedin.com/pulse/behind-build-how-we-scale-kubernetes-zally-zallyai-39u5e">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                            Kubernetes
-                        </a>
-                        <a href="https://www.linkedin.com/pulse/behind-build-zenml-zallyai-xxq8e">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                            ZenML
-                        </a>
-                        <a href="https://www.linkedin.com/pulse/data-versioning-scale-lakefs-how-were-bringing-version-control-uaese">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                            LakeFS
-                        </a>
-                        <a href="https://www.linkedin.com/posts/zallyai_zally-mlflow-machinelearning-activity-7333418798164725760--wMw">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
-                            MLflow
-                        </a>
-                        <a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-github"></use></svg>
-                            Inference project
-                        </a>
-                        <a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-medium"></use></svg>
-                            Refactoring article
-                        </a>
-                        <a href="https://blog.dataengineerthings.org/apache-kafka-explained-be4b6f6d1591">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-medium"></use></svg>
-                            Kafka article
-                        </a>
-                    </p>
+                    <div class="related">
+                        <div class="related-head">
+                            <p class="related-label">Related projects and write-ups</p>
+                            <div class="related-controls">
+                                <span class="related-count" aria-live="polite">1/7</span>
+                                <button type="button" class="coursework-arrow" aria-label="Previous related item">‹</button>
+                                <button type="button" class="coursework-arrow" aria-label="Next related item">›</button>
+                            </div>
+                        </div>
+                        <div class="coursework-row">
+                            <div class="coursework">
+                                <article class="item writing-item coursework-card is-active">
+                                    <a href="https://www.linkedin.com/pulse/behind-build-how-we-scale-kubernetes-zally-zallyai-39u5e">
+                                        <img class="thumb thumb-cover" src="assets/work/kubernetes.png" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://www.linkedin.com/pulse/behind-build-how-we-scale-kubernetes-zally-zallyai-39u5e">How we scale with Kubernetes at Zally</a></p>
+                                        <p>Node groups, taints, and scheduling for inference, models, auth, and MLOps.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://www.linkedin.com/pulse/behind-build-zenml-zallyai-xxq8e">
+                                        <img class="thumb thumb-cover" src="assets/work/zenml.png" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://www.linkedin.com/pulse/behind-build-zenml-zallyai-xxq8e">Behind the Build: ZenML</a></p>
+                                        <p>Moving scheduled SageMaker notebooks into pipelines that can run locally, on SageMaker, or on Kubernetes.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://www.linkedin.com/pulse/data-versioning-scale-lakefs-how-were-bringing-version-control-uaese">
+                                        <img class="thumb thumb-cover" src="assets/work/lakefs.png" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://www.linkedin.com/pulse/data-versioning-scale-lakefs-how-were-bringing-version-control-uaese">Data versioning at scale with lakeFS</a></p>
+                                        <p>Branching and versioning behavioural data, instead of copying S3 folders by hand.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://www.linkedin.com/posts/zallyai_zally-mlflow-machinelearning-activity-7333418798164725760--wMw">
+                                        <img class="thumb thumb-cover" src="assets/work/mlflow.jpg" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://www.linkedin.com/posts/zallyai_zally-mlflow-machinelearning-activity-7333418798164725760--wMw">Behind the Build: MLflow</a></p>
+                                        <p>Logging training runs and packaging models for deployment.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">
+                                        <img class="thumb" src="assets/projects/drift.png" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">Distributed inference and drift detection</a></p>
+                                        <p>Stateless model servers, drift checks on a rolling window, and Grafana.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">
+                                        <img class="thumb" src="assets/writing/fastapi.png" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">Refactoring a FastAPI inference endpoint</a></p>
+                                        <p>Replacing a growing if-else inference endpoint with a cleaner FastAPI structure.</p>
+                                    </div>
+                                </article>
+                                <article class="item writing-item coursework-card">
+                                    <a href="https://blog.dataengineerthings.org/apache-kafka-explained-be4b6f6d1591">
+                                        <img class="thumb thumb-cover" src="assets/writing/kafka.jpg" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://blog.dataengineerthings.org/apache-kafka-explained-be4b6f6d1591">Apache Kafka Explained</a></p>
+                                        <p>The theory behind Kafka for real-time streams.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </article>
 
@@ -137,13 +183,24 @@
                     <h3>Data Scientist, Zally</h3>
                     <p class="meta">Jul 2023 – Jan 2025 · Manchester</p>
                     <p>Researched and built continuous behavioural ML models from IoT sensor data, for continuous authentication.</p>
-                    <p class="related-label">Related write-ups</p>
-                    <p class="icon-links">
-                        <a href="https://medium.com/@adilsaid64/tutorial-a-recipe-to-frequentist-hypothesis-testing-in-python-a-b-testing-d0cccda2553f">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-medium"></use></svg>
-                            Hypothesis testing
-                        </a>
-                    </p>
+                    <div class="related">
+                        <div class="related-head">
+                            <p class="related-label">Related write-ups</p>
+                        </div>
+                        <div class="coursework-row">
+                            <div class="coursework">
+                                <article class="item writing-item coursework-card is-active">
+                                    <a href="https://medium.com/@adilsaid64/tutorial-a-recipe-to-frequentist-hypothesis-testing-in-python-a-b-testing-d0cccda2553f">
+                                        <img class="thumb thumb-cover" src="assets/work/hypothesis.jpg" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://medium.com/@adilsaid64/tutorial-a-recipe-to-frequentist-hypothesis-testing-in-python-a-b-testing-d0cccda2553f">A recipe for frequentist hypothesis testing</a></p>
+                                        <p>A practical recipe for frequentist hypothesis testing and A/B tests in Python.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </article>
 
@@ -153,13 +210,24 @@
                     <h3>Data Engineer, Upwork</h3>
                     <p class="meta">Jun 2022 – Jun 2024 · Remote</p>
                     <p>Freelance data scraping and consultancy projects.</p>
-                    <p class="related-label">Related write-ups</p>
-                    <p class="icon-links">
-                        <a href="https://medium.com/@adilsaid64/introduction-to-web-scraping-a-step-by-step-guide-in-python-5ed87d67fd4a">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-medium"></use></svg>
-                            Web scraping
-                        </a>
-                    </p>
+                    <div class="related">
+                        <div class="related-head">
+                            <p class="related-label">Related write-ups</p>
+                        </div>
+                        <div class="coursework-row">
+                            <div class="coursework">
+                                <article class="item writing-item coursework-card is-active">
+                                    <a href="https://medium.com/@adilsaid64/introduction-to-web-scraping-a-step-by-step-guide-in-python-5ed87d67fd4a">
+                                        <img class="thumb thumb-cover" src="assets/work/scraping.jpg" alt="" width="112" height="72">
+                                    </a>
+                                    <div>
+                                        <p class="related-title"><a href="https://medium.com/@adilsaid64/introduction-to-web-scraping-a-step-by-step-guide-in-python-5ed87d67fd4a">Introduction to web scraping</a></p>
+                                        <p>A step-by-step guide to scraping pages with Python.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </article>
         </section>
@@ -182,22 +250,6 @@
                         <a href="https://pub.towardsai.net/rag-in-practice-exploring-versioning-observability-and-evaluation-in-production-systems-85dc28e1d9a8">
                             <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-medium"></use></svg>
                             Write-up
-                        </a>
-                    </p>
-                </div>
-            </article>
-
-            <article class="item writing-item">
-                <a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">
-                    <img class="thumb" src="assets/projects/drift.png" alt="" width="112" height="72">
-                </a>
-                <div>
-                    <h3>Distributed inference and drift detection</h3>
-                    <p>Stateless model servers behind NGINX, stateful metric servers running KS tests on a rolling window, and Grafana for drift. Load-tested with Locust. Looking at how to scale the stateful side.</p>
-                    <p class="icon-links">
-                        <a href="https://github.com/adilsaid64/distributed-ml-inference-drift-detection">
-                            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#icon-github"></use></svg>
-                            GitHub
                         </a>
                     </p>
                 </div>
@@ -279,17 +331,6 @@
                     <h3><a href="https://pub.towardsai.net/rag-in-practice-exploring-versioning-observability-and-evaluation-in-production-systems-85dc28e1d9a8">RAG in Practice</a></h3>
                     <p class="meta">Jun 2025 · Towards AI</p>
                     <p>Versioning, observability, and evaluation in a production-minded RAG system.</p>
-                </div>
-            </article>
-
-            <article class="item writing-item">
-                <a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">
-                    <img class="thumb" src="assets/writing/fastapi.png" alt="" width="112" height="72">
-                </a>
-                <div>
-                    <h3><a href="https://pub.towardsai.net/refactoring-a-fastapi-inference-endpoint-that-wouldnt-stop-growing-ef3e13a067f6">Refactoring a FastAPI inference endpoint</a></h3>
-                    <p class="meta">Jan 2026 · Towards AI</p>
-                    <p>Replacing a growing if-else endpoint with interfaces, adapters, factories, and dependency injection.</p>
                 </div>
             </article>
 

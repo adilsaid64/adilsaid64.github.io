@@ -248,8 +248,70 @@ h2 {
 
 .related-label + .icon-links,
 .related-label + .writing-item,
-.related-label + .coursework-row {
+.related-label + .coursework-row,
+.related {
     margin-top: 0.7rem;
+}
+
+.related-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 1.6rem;
+}
+
+.related-head .related-label {
+    margin: 0;
+}
+
+.related-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.1rem;
+}
+
+.related-count {
+    margin-right: 0.3rem;
+    color: var(--muted);
+    font-family: system-ui, sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.01em;
+}
+
+.related.is-single .related-controls,
+.related:not(:has(.coursework-arrow)) .related-controls {
+    display: none;
+}
+
+.related .coursework-row {
+    display: block;
+    margin-top: 0.45rem;
+}
+
+.job .related-title,
+.related-title {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.related-title a {
+    text-decoration: none;
+}
+
+.related-title a:hover {
+    text-decoration: underline;
+}
+
+.related .coursework-card p:not(.related-title) {
+    margin: 0.2rem 0 0;
+}
+
+.thumb-cover {
+    object-fit: cover;
+    background: var(--bg);
 }
 
 .coursework-row {
@@ -270,6 +332,10 @@ h2 {
 
 .coursework-card.is-active {
     display: flex;
+}
+
+.coursework-card > div {
+    min-width: 0;
 }
 
 .coursework-arrow {
