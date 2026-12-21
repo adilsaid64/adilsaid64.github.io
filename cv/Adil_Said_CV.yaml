@@ -30,7 +30,7 @@ cv:
         end_date: present
         location: Manchester, UK
         highlights:
-          - Set up **MLOps as a service** with MLflow, ZenML and AWS SageMaker, and standardised model training, model registries and model promotions across about **20 models**.
+          - Set up **MLOps as a service** with MLflow, ZenML and AWS SageMaker, and standardised model training, model registries and model promotions across **17 models**, with over **3,000 training runs** to date.
           - Helped build **Optic**, the production application that uses the MLOps service and handles over **1 million events a day**.
           - Automated deployment of **8 computer vision models** to **20+ NVIDIA Jetson** devices in Europe and the US, using MQTT, MLflow and on-device TensorRT conversion.
           - Built an **event-driven forecasting pipeline** on AWS, scoring predictions against ground truth as outcomes arrive.
